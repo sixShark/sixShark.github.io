@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>刘威 · 个人主页</title>
+<meta name="description" content="刘威 — 2001 年生，江苏常州。常州龙成润龙蔬菜有限公司总裁、厦门棘星海洋科技有限公司董事长、集梦追光摄影工作室创始人。集美大学水产养殖学学士，工商管理学院商务2571班在读。">
+<meta name="theme-color" content="#07172e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-950:#050f1f; --navy-900:#07172e; --navy-800:#0b2545; --navy-700:#123a66; --navy-600:#1b4d86;
+  --line:rgba(255,255,255,.10); --line-strong:rgba(255,255,255,.18);
+  --text:#e8eef7; --text-dim:#9db0c9; --text-mute:#6f84a1;
+  --gold:#d9b45a; --gold-soft:#f0d894; --gold-deep:#b08a34; --cyan:#4fc3d9;
+  --card:rgba(255,255,255,.035); --card-hover:rgba(255,255,255,.06);
+  --radius:16px; --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--navy-950);color:var(--text);line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{line-height:1.3;font-weight:700;letter-spacing:.01em}
+a{color:inherit;text-decoration:none}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* 背景 */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;
+  background:radial-gradient(1100px 620px at 78% -8%, rgba(79,195,217,.16), transparent 62%),
+             radial-gradient(900px 560px at 8% 12%, rgba(217,180,90,.11), transparent 60%),
+             linear-gradient(180deg,#07172e 0%,#061529 46%,#050f1f 100%)}
+.bg::after{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 25%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(ellipse at 50% 25%,#000 30%,transparent 78%)}
+#bubbles{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55}
+
+/* 导航 */
+header.nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:rgba(5,15,31,.72);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+header.nav.scrolled{border-bottom-color:var(--line);background:rgba(5,15,31,.88)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.04em}
+.brand .mark{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:"Noto Serif SC",serif;
+  font-size:15px;color:var(--navy-950);background:linear-gradient(135deg,var(--gold-soft),var(--gold));box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{padding:8px 13px;border-radius:999px;font-size:14px;color:var(--text-dim);transition:.2s;white-space:nowrap}
+.nav-links a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.nav-links a.active{color:var(--gold-soft);background:rgba(217,180,90,.12)}
+.nav-cta{font-size:14px;padding:9px 18px;border-radius:999px;font-weight:500;
+  background:linear-gradient(135deg,var(--gold-soft),var(--gold));color:var(--navy-950)!important}
+.nav-cta:hover{filter:brightness(1.07)}
+.menu-btn{display:none;background:none;border:1px solid var(--line-strong);color:var(--text);width:40px;height:40px;border-radius:10px;font-size:18px;cursor:pointer}
+
+/* 区块 */
+section{padding:96px 0}
+.sec-head{margin-bottom:44px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold);opacity:.7}
+.sec-head h2{font-family:"Noto Serif SC",serif;font-size:clamp(26px,3.4vw,38px)}
+.sec-head p{color:var(--text-dim);margin-top:12px;max-width:680px}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.hero .tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--cyan);
+  border:1px solid rgba(79,195,217,.32);background:rgba(79,195,217,.08);padding:6px 14px;border-radius:999px;margin-bottom:24px}
+.hero .tag .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(79,195,217,.18)}
+.hero h1{font-family:"Noto Serif SC",serif;font-size:clamp(42px,6.2vw,76px);letter-spacing:.02em}
+.hero h1 .en{display:block;font-family:"Noto Sans SC",sans-serif;font-weight:300;font-size:clamp(15px,1.7vw,20px);
+  letter-spacing:.42em;color:var(--text-mute);margin-top:10px;text-transform:uppercase}
+.hero .role{margin-top:26px;font-size:clamp(16px,1.6vw,19px);color:var(--text-dim);max-width:620px}
+.hero .role b{color:var(--text);font-weight:500}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;font-size:15px;font-weight:500;transition:.22s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:linear-gradient(135deg,var(--gold-soft),var(--gold));color:var(--navy-950);box-shadow:0 10px 30px -12px rgba(217,180,90,.65)}
+.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-ghost{border-color:var(--line-strong);color:var(--text)}
+.btn-ghost:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.32)}
+.hero .meta{display:flex;flex-wrap:wrap;gap:26px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.hero .meta div{display:flex;flex-direction:column}
+.hero .meta .k{font-size:12px;color:var(--text-mute);letter-spacing:.1em}
+.hero .meta .v{font-size:15px;color:var(--text);margin-top:3px}
+
+/* 头像卡 */
+.avatar-card{position:relative;justify-self:center;width:min(320px,80vw);border-radius:26px;
+  border:1px solid var(--line-strong);background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));
+  padding:24px 24px 22px;display:flex;flex-direction:column;overflow:visible}
+.avatar-card::before{content:"";position:absolute;inset:-40% -40% auto auto;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(217,180,90,.22),transparent 68%);pointer-events:none}
+.avatar{position:relative;width:100%;aspect-ratio:390/567;background:transparent;border:0}
+.avatar::before{content:"";position:absolute;inset:8% 6% 4% 6%;border-radius:22px;
+  background:linear-gradient(155deg,rgba(217,180,90,.30),rgba(79,195,217,.20) 55%,rgba(18,58,102,.35));
+  border:1px solid rgba(255,255,255,.16);box-shadow:0 22px 46px -18px rgba(0,0,0,.65)}
+.avatar::after{content:"";position:absolute;inset:16% 0 0 14%;border-radius:26px;
+  border:1px dashed rgba(217,180,90,.34);pointer-events:none}
+.avatar img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;object-position:center bottom;
+  filter:drop-shadow(0 16px 22px rgba(0,0,0,.5));animation:float 5.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.avatar .mono{position:absolute;inset:0;display:grid;place-items:center;font-family:"Noto Serif SC",serif;font-size:76px;color:var(--gold-soft)}
+.avatar-card .who{position:relative;margin-top:20px}
+.avatar-card .who .n{font-size:20px;font-weight:700}
+.avatar-card .who .s{font-size:13.5px;color:var(--text-dim);margin-top:4px}
+.avatar-card .chips{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{font-size:12px;padding:5px 11px;border-radius:999px;border:1px solid var(--line-strong);color:var(--text-dim)}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px}
+.about-text p{color:var(--text-dim);margin-bottom:18px;font-size:16px}
+.about-text p b{color:var(--text);font-weight:500}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.stat{border:1px solid var(--line);border-radius:14px;padding:18px 16px;background:var(--card)}
+.stat .num{font-family:"Noto Serif SC",serif;font-size:28px;color:var(--gold-soft);line-height:1.1}
+.stat .lbl{font-size:13px;color:var(--text-mute);margin-top:6px}
+.info-list{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:8px 22px}
+.info-list .row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.info-list .row:last-child{border-bottom:0}
+.info-list .row .k{color:var(--text-mute);white-space:nowrap}
+.info-list .row .v{color:var(--text);text-align:right}
+
+/* 企业身份 */
+.orgs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.org{position:relative;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:26px;transition:.25s;overflow:hidden}
+.org:hover{border-color:rgba(217,180,90,.45);background:var(--card-hover);transform:translateY(-4px)}
+.org::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold),var(--cyan))}
+.org .role-line{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.org .title{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--navy-950);background:linear-gradient(135deg,var(--gold-soft),var(--gold));padding:4px 12px;border-radius:999px}
+.org .city{font-size:12.5px;color:var(--text-mute)}
+.org h3{font-size:20px;margin-bottom:8px}
+.org .desc{font-size:14.5px;color:var(--text-dim)}
+
+/* 卡片网格 */
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{position:relative;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:26px;transition:.25s;overflow:hidden}
+.card:hover{border-color:rgba(217,180,90,.42);background:var(--card-hover);transform:translateY(-4px)}
+.card .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.card .badge{font-size:12px;letter-spacing:.06em;padding:4px 11px;border-radius:999px;color:var(--gold-soft);border:1px solid rgba(217,180,90,.35);background:rgba(217,180,90,.09)}
+.card .period{font-size:12.5px;color:var(--text-mute)}
+.card h3{font-size:20px;margin-bottom:10px}
+.card .desc{color:var(--text-dim);font-size:14.8px}
+.card ul{margin-top:14px;padding-left:0;list-style:none}
+.card ul li{position:relative;padding-left:18px;font-size:14.5px;color:var(--text-dim);margin-bottom:7px}
+.card ul li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--gold);opacity:.85}
+.card .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.card.featured{grid-column:span 2;background:linear-gradient(135deg,rgba(217,180,90,.10),rgba(79,195,217,.06))}
+.card.featured h3{font-size:23px}
+.card.muted{opacity:.86;border-style:dashed}
+.card.muted .badge{color:var(--text-dim);border-color:var(--line-strong);background:rgba(255,255,255,.05)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:30px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:1px;background:linear-gradient(180deg,var(--gold),rgba(79,195,217,.5),transparent)}
+.tl-item{position:relative;padding-bottom:34px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-27px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--navy-950);
+  border:2px solid var(--gold);box-shadow:0 0 0 4px rgba(217,180,90,.12)}
+.tl-item.edu::before{border-color:var(--cyan);box-shadow:0 0 0 4px rgba(79,195,217,.14)}
+.tl-item .date{font-size:13px;color:var(--gold);letter-spacing:.06em}
+.tl-item.edu .date{color:var(--cyan)}
+.tl-item h4{font-size:17px;margin:4px 0 6px}
+.tl-item p{font-size:14.6px;color:var(--text-dim)}
+
+/* 技能 */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill-box{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:24px}
+.skill-box h4{font-size:16px;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.skill-box h4 .ico{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:rgba(217,180,90,.14);color:var(--gold-soft);font-size:14px}
+.bar{margin-bottom:14px}
+.bar .lbl{display:flex;justify-content:space-between;font-size:13.5px;color:var(--text-dim);margin-bottom:6px}
+.bar .track{height:6px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}
+.bar .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--cyan))}
+.pill-list{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font-size:13px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--text-dim)}
+
+/* 证书 */
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cert{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:20px;transition:.22s}
+.cert:hover{border-color:rgba(217,180,90,.4);transform:translateY(-3px)}
+.cert .kind{font-size:12px;color:var(--cyan);letter-spacing:.08em;margin-bottom:8px}
+.cert .name{font-size:16px;font-weight:600}
+.cert .note{font-size:13px;color:var(--text-mute);margin-top:6px}
+
+/* GitHub */
+.gh-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.gh-profile{display:flex;align-items:center;gap:20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:22px 24px;margin-bottom:22px}
+.gh-profile img{width:74px;height:74px;border-radius:50%;border:2px solid rgba(217,180,90,.5)}
+.gh-profile .info{flex:1;min-width:0}
+.gh-profile .name{font-size:19px;font-weight:700}
+.gh-profile .login{color:var(--text-mute);font-size:14px}
+.gh-profile .bio{color:var(--text-dim);font-size:14.5px;margin-top:4px}
+.gh-stats{display:flex;gap:26px;flex-wrap:wrap}
+.gh-stats .s{text-align:center}
+.gh-stats .s b{display:block;font-family:"Noto Serif SC",serif;font-size:22px;color:var(--gold-soft)}
+.gh-stats .s span{font-size:12.5px;color:var(--text-mute)}
+.gh-controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.gh-btn{font-size:13.5px;padding:7px 15px;border-radius:999px;border:1px solid var(--line-strong);background:transparent;color:var(--text-dim);cursor:pointer;transition:.2s}
+.gh-btn:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.gh-btn.on{color:var(--gold-soft);border-color:rgba(217,180,90,.5);background:rgba(217,180,90,.1)}
+.repos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.repo{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:20px;display:flex;flex-direction:column;transition:.22s}
+.repo:hover{border-color:rgba(79,195,217,.45);transform:translateY(-3px);background:var(--card-hover)}
+.repo .name{font-size:16px;font-weight:600;color:var(--cyan);word-break:break-word}
+.repo .desc{font-size:13.8px;color:var(--text-dim);margin:9px 0 14px;flex:1}
+.repo .foot{display:flex;align-items:center;gap:14px;font-size:12.5px;color:var(--text-mute);flex-wrap:wrap}
+.repo .lang{display:inline-flex;align-items:center;gap:6px}
+.repo .lang i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.gh-graph{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:22px;margin-top:22px;overflow-x:auto}
+.gh-graph h4{font-size:15px;margin-bottom:14px;color:var(--text-dim);font-weight:500}
+.gh-graph img{display:block;max-width:100%;filter:saturate(.85)}
+.gh-notice{border:1px dashed var(--line-strong);border-radius:14px;padding:26px;color:var(--text-dim);font-size:14.5px}
+.gh-notice code{background:rgba(255,255,255,.08);padding:2px 7px;border-radius:5px;font-family:ui-monospace,Consolas,monospace;font-size:13.5px;color:var(--gold-soft)}
+.gh-loading{color:var(--text-mute);font-size:14.5px;padding:18px 0}
+
+/* 联系 */
+.contact{border:1px solid var(--line);border-radius:22px;padding:48px 44px;background:linear-gradient(135deg,rgba(217,180,90,.10),rgba(79,195,217,.06))}
+.contact h2{font-family:"Noto Serif SC",serif;font-size:clamp(24px,3vw,34px)}
+.contact p{color:var(--text-dim);margin-top:12px;max-width:600px}
+.contact .links{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.contact .link{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:12px;border:1px solid var(--line-strong);
+  background:rgba(5,15,31,.45);font-size:14.5px;transition:.2s}
+.contact .link:hover{border-color:var(--gold);color:var(--gold-soft);transform:translateY(-2px)}
+footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--text-mute);font-size:13.5px}
+footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- 互动组件 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.filter{font-size:13.5px;padding:8px 16px;border-radius:999px;border:1px solid var(--line-strong);background:transparent;
+  color:var(--text-dim);cursor:pointer;transition:.2s;font-family:inherit}
+.filter:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.filter.on{color:var(--navy-950);border-color:transparent;background:linear-gradient(135deg,var(--gold-soft),var(--gold));font-weight:500}
+.hide{display:none!important}
+
+/* 照片墙 */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.shot{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card);
+  cursor:zoom-in;transition:.25s;aspect-ratio:4/3}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.shot:hover{transform:translateY(-3px);border-color:rgba(217,180,90,.45)}
+.shot:hover img{transform:scale(1.06)}
+.shot figcaption{position:absolute;inset:auto 0 0 0;padding:26px 16px 14px;font-size:13.5px;color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(5,15,31,.88));line-height:1.5}
+.shot .zoom{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(5,15,31,.6);color:#fff;font-size:13px;opacity:0;transition:.2s}
+.shot:hover .zoom{opacity:1}
+
+/* 灯箱 */
+.lightbox{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;
+  background:rgba(3,9,18,.93);backdrop-filter:blur(6px);padding:32px}
+.lightbox.open{display:flex}
+.lightbox figure{max-width:min(1100px,92vw);text-align:center}
+.lightbox img{max-width:100%;max-height:76vh;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lightbox figcaption{margin-top:16px;color:var(--text-dim);font-size:15px}
+.lightbox .counter{margin-top:6px;font-size:12.5px;color:var(--text-mute);letter-spacing:.1em}
+.lb-btn{position:absolute;width:46px;height:46px;border-radius:50%;border:1px solid var(--line-strong);
+  background:rgba(255,255,255,.06);color:#fff;font-size:18px;cursor:pointer;display:grid;place-items:center;transition:.2s}
+.lb-btn:hover{background:rgba(217,180,90,.25);border-color:var(--gold)}
+.lb-prev{left:24px;top:50%;transform:translateY(-50%)}
+.lb-next{right:24px;top:50%;transform:translateY(-50%)}
+.lb-close{top:24px;right:24px;font-size:20px}
+
+/* 复制按钮 / 提示 */
+.copy{position:relative;cursor:pointer}
+.copy .tip{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(4px);
+  background:var(--gold);color:var(--navy-950);font-size:12px;padding:4px 9px;border-radius:6px;white-space:nowrap;
+  opacity:0;pointer-events:none;transition:.2s;font-weight:500}
+.copy.copied .tip{opacity:1;transform:translateX(-50%)}
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:120;
+  background:rgba(11,37,69,.96);border:1px solid rgba(217,180,90,.5);color:var(--text);
+  padding:11px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 12px 34px rgba(0,0,0,.45)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 / 光标光晕 */
+.top-btn{position:fixed;right:26px;bottom:26px;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line-strong);background:rgba(5,15,31,.8);color:var(--text);cursor:pointer;
+  display:grid;place-items:center;font-size:17px;opacity:0;pointer-events:none;transition:.3s;backdrop-filter:blur(8px)}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{border-color:var(--gold);color:var(--gold-soft)}
+.glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:-1;
+  background:radial-gradient(circle,rgba(79,195,217,.10),transparent 65%);transform:translate(-50%,-50%);
+  transition:opacity .4s;opacity:0}
+.glow.on{opacity:1}
+
+/* 数字滚动 */
+.stat .num[data-count]{font-variant-numeric:tabular-nums}
+
+@media (max-width:980px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;gap:40px}
+  .avatar-card{order:-1;width:min(280px,70vw)}
+  .projects,.orgs,.gallery{grid-template-columns:1fr}
+  .card.featured{grid-column:span 1}
+  .skills,.certs{grid-template-columns:1fr 1fr}
+  .repos{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:rgba(5,15,31,.97);border-bottom:1px solid var(--line);padding:12px 20px 20px;border-radius:0 0 16px 16px}
+  .menu-btn{display:grid;place-items:center}
+}
+@media (max-width:600px){
+  section{padding:72px 0}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .skills,.certs,.repos{grid-template-columns:1fr}
+  .contact{padding:32px 24px}
+  .hero{padding-top:100px}
+  .gh-profile{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<canvas id="bubbles"></canvas>
+
+<!-- 导航 -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand"><span class="mark">刘</span><span>刘威 · Liu Wei</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">关于</a>
+      <a href="#business">企业</a>
+      <a href="#education">教育</a>
+      <a href="#projects">项目</a>
+      <a href="#gallery">照片</a>
+      <a href="#journey">经历</a>
+      <a href="#certs">证书</a>
+      <a href="#github">GitHub</a>
+      <a href="#contact" class="nav-cta">联系</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="菜单">☰</button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="tag"><span class="dot"></span>江苏常州 · 集美大学 · 工商管理学院商务2571班</span>
+      <h1>刘威<span class="en">Liu Wei</span></h1>
+      <p class="role">
+        <b>海洋科技</b>与<b>现代农业</b>两条实业的经营者，<b>影像工作室</b>创始人。
+        水产养殖学本科出身，现在在读商科——把实验室里的生物知识，变成能经营、能复制、能规模化的生意。
+      </p>
+      <div class="actions">
+        <a href="#business" class="btn btn-primary">我在经营什么 →</a>
+        <a href="#github" class="btn btn-ghost" id="heroGh">GitHub 主页</a>
+        <a href="#contact" class="btn btn-ghost">取得联系</a>
+      </div>
+      <div class="meta">
+        <div><span class="k">出生</span><span class="v">2001 年 10 月</span></div>
+        <div><span class="k">籍贯</span><span class="v">山东临沂</span></div>
+        <div><span class="k">现居</span><span class="v">福建厦门（在读）</span></div>
+        <div><span class="k">企业分布</span><span class="v">厦门 · 常州</span></div>
+      </div>
+    </div>
+    <div class="avatar-card">
+      <div class="avatar" id="avatarBox">
+        <img id="avatarImg" alt="刘威" style="display:none">
+      </div>
+      <div>
+        <div class="who">
+          <div class="n">刘威</div>
+          <div class="s">龙成润龙总裁 · 棘星海洋董事长 · 集梦追光创始人</div>
+        </div>
+        <div class="chips">
+          <span class="chip">海洋科技</span>
+          <span class="chip">现代农业</span>
+          <span class="chip">影像服务</span>
+          <span class="chip">数据分析</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 关于 -->
+<section id="about">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">About</span>
+      <h2>关于我</h2>
+      <p>2001 年生人，从水产养殖走到商业经营，现在同时打理四家企业身份。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>我是刘威，<b>2001 年 10 月</b>出生，籍贯<b>山东临沂</b>，此前常住<b>江苏常州</b>，现在在<b>福建厦门</b>读大学。2021 年考入集美大学<b>水产养殖学</b>专业，2025 年 7 月获学士学位；同年进入集美大学工商管理学院<b>商务 2571 班</b>继续深造，并辅修<b>电子商务</b>第二学位。</p>
+        <p>本科四年让我真正理解了一门"活"的生意：观赏海洋生物的繁育、养护与病害防治，水族箱造景，以及执业兽医（水生）背后的专业门槛。这段经历没有留在实验室里，而是变成了现在的<b>厦门棘星海洋科技有限公司</b>。</p>
+        <p>在商科阶段，我补上了另一半——商业策划、数据分析、新媒体运营与团队管理。回到常州后，我接手<b>龙成润龙蔬菜</b>的经营，把农业供应链当成一门现代生意来做；同时创立<b>集梦追光摄影工作室</b>，并为贸易企业提供经营顾问服务。</p>
+        <p>我认为自己不是"学生创业者"，而是一个<b>已经在经营的人</b>：几家公司的名字挂在工商档案上，账要算、货要发、人要管。</p>
+        <div class="stat-row">
+          <div class="stat"><div class="num" data-count="4">4</div><div class="lbl">企业身份</div></div>
+          <div class="stat"><div class="num" data-count="2">2</div><div class="lbl">本科专业</div></div>
+          <div class="stat"><div class="num" data-count="100" data-suffix="+">100+</div><div class="lbl">场科普巡展</div></div>
+          <div class="stat"><div class="num" data-count="4" data-suffix=" 年">4 年</div><div class="lbl">飞盘教学经验</div></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="info-list">
+          <div class="row"><span class="k">姓名</span><span class="v">刘威</span></div>
+          <div class="row"><span class="k">出生年月</span><span class="v">2001 年 10 月 8 日</span></div>
+          <div class="row"><span class="k">籍贯</span><span class="v">山东临沂</span></div>
+          <div class="row"><span class="k">现居 / 求学</span><span class="v">福建厦门</span></div>
+          <div class="row"><span class="k">此前常住</span><span class="v">江苏常州</span></div>
+          <div class="row"><span class="k">企业分布</span><span class="v">厦门 · 常州</span></div>
+          <div class="row"><span class="k">本科学位</span><span class="v">集美大学 · 水产养殖学（2021.9—2025.7）</span></div>
+          <div class="row"><span class="k">在读</span><span class="v">集美大学工商管理学院 · 商务 2571 班</span></div>
+          <div class="row"><span class="k">第二学位</span><span class="v">电子商务</span></div>
+          <div class="row"><span class="k">执业资格</span><span class="v">执业兽医（水生）等</span></div>
+          <div class="row"><span class="k">电话</span><span class="v">18150886939</span></div>
+          <div class="row"><span class="k">邮箱</span><span class="v">1159185498@qq.com</span></div>
+          <div class="row"><span class="k">GitHub</span><span class="v">github.com/sixShark</span></div>
+          <div class="row"><span class="k">抖音</span><span class="v">83423037453</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 企业身份 -->
+<section id="business">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Business</span>
+      <h2>企业身份</h2>
+      <p>四家企业，四种完全不同的生意：农业供应链、海洋科技、影像服务与贸易顾问。</p>
+    </div>
+    <div class="orgs">
+      <article class="org reveal">
+        <div class="role-line"><span class="title">总裁</span><span class="city">江苏 · 常州</span></div>
+        <h3>常州龙成润龙蔬菜有限公司</h3>
+        <p class="desc">负责公司整体经营。蔬菜从田间到餐桌的链条很长，品控、损耗、周转与渠道每一环都直接决定利润——这是我把供应链当成一门精细生意来打磨的地方。</p>
+      </article>
+      <article class="org reveal">
+        <div class="role-line"><span class="title">董事长</span><span class="city">福建 · 厦门</span></div>
+        <h3>厦门棘星海洋科技有限公司</h3>
+        <p class="desc">以水产养殖学专业背景做海洋科技：观赏海洋生物繁育与养护、科普展陈与课程、海洋文创与研学服务。背靠集美大学水产学院的技术积累，把专业能力做成可交付的产品。</p>
+      </article>
+      <article class="org reveal">
+        <div class="role-line"><span class="title">创始人 · 行政主管</span><span class="city">集美大学创业园 229-3</span></div>
+        <h3>集梦追光摄影工作室</h3>
+        <p class="desc">工作室入驻集美大学创业园，我负责创立与日常行政管理：排期调度、人员分工、客户对接与成本控制。影像服务是典型的"人 + 设备 + 时间"生意，考验的是流程与效率。</p>
+      </article>
+      <article class="org reveal">
+        <div class="role-line"><span class="title">顾问</span><span class="city">贸易方向</span></div>
+        <h3>启尚诚贸</h3>
+        <p class="desc">为贸易业务提供经营顾问支持：渠道梳理、经营策略与执行落地建议，把在农业与海洋两条线上积累的供应链经验迁移到贸易场景。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 教育 -->
+<section id="education">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Education</span>
+      <h2>教育与成长</h2>
+      <p>从常州西林到集美大学，两段本科，一段从生物到商业的转向。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item edu reveal">
+        <div class="date">幼儿园 · 小学 · 初中</div>
+        <h4>常州西林实验学校</h4>
+        <p>在常州西林完成幼儿园、小学与初中的全部学业。</p>
+      </div>
+      <div class="tl-item edu reveal">
+        <div class="date">高中</div>
+        <h4>常州北郊高级中学</h4>
+        <p>高中阶段就读于常州北郊高级中学。</p>
+      </div>
+      <div class="tl-item edu reveal">
+        <div class="date">高考</div>
+        <h4>江苏大学 · 车辆工程（中外合作办学）录取</h4>
+        <p>参加江苏高考，被江苏大学车辆工程中外合作办学专业录取；但因疫情无法出国就读，最终放弃该录取资格。</p>
+      </div>
+      <div class="tl-item edu reveal">
+        <div class="date">复读</div>
+        <h4>常州前黄国际</h4>
+        <p>因疫情无法出国，选择复读一年，在常州前黄国际学校完成备考，次年考入集美大学水产养殖学。</p>
+      </div>
+      <div class="tl-item edu reveal">
+        <div class="date">2021.09 — 2025.07</div>
+        <h4>集美大学 · 水产养殖学（本科）</h4>
+        <p>系统学习水生生物学、养殖技术、病害防治与水族造景；参与海洋渔业协会与自然科学馆讲解队，取得执业兽医（水生）资格；本科毕业论文为《低等水生动物线粒体序列特征分析》。</p>
+      </div>
+      <div class="tl-item edu reveal">
+        <div class="date">2025.09 — 至今</div>
+        <h4>集美大学 · 工商管理学院 商务 2571 班</h4>
+        <p>第二段本科，辅修电子商务第二学位。修读商业数据分析、客户关系管理、网络营销、电商系统分析与设计、Linux / Shell、计算机网络等课程，补齐商业与数据能力。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 项目 -->
+<section id="projects">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Projects</span>
+      <h2>项目与作品</h2>
+      <p>科普公益、学术研究、商业策划与数据分析，都留下了可交付的东西。</p>
+    </div>
+    <div class="filters reveal" id="projFilters">
+      <button class="filter on" data-f="all">全部</button>
+      <button class="filter" data-f="sci">科普与学术</button>
+      <button class="filter" data-f="biz">商业与运营</button>
+      <button class="filter" data-f="data">数据分析</button>
+      <button class="filter" data-f="past">已结束</button>
+    </div>
+    <div class="projects">
+      <article class="card featured reveal" data-cat="sci">
+        <div class="top"><span class="badge">省赛项目 · 负责人</span><span class="period">2026 — 至今</span></div>
+        <h3>方寸见蓝海 —— 跨越山海的海洋生物科普行动</h3>
+        <p class="desc">我担任负责人的科普公益与轻量创业项目：把可移动的微型海洋科普展箱送进乡村与内陆校园，配合分龄 PBL 课程与线上云课堂，让没见过海的孩子也能认识海洋生物。指导教师：陈楠、王园、张仪华、王淑红。</p>
+        <ul>
+          <li>核心产品：模块化移动式微型海洋科普展箱，已迭代多代</li>
+          <li>四位一体模式：活体展陈 — 课程教学 — 实践共创 — 文化传播</li>
+          <li>累计开展百余场线下巡展，服务上万名青少年</li>
+          <li>形成"硬件 + 课程 + 文创 + 云课"的产品矩阵，取得多项软件著作权与科普论文成果</li>
+          <li>2026 年 9 月以 48㎡ 骑楼店方案参与省赛并落地试点</li>
+        </ul>
+        <div class="tags"><span class="chip">项目负责人</span><span class="chip">海洋科普</span><span class="chip">硬件 + 课程</span><span class="chip">闽宁协作</span><span class="chip">闽台交流</span></div>
+      </article>
+
+      <article class="card reveal" data-cat="sci">
+        <div class="top"><span class="badge">学术研究</span><span class="period">本科毕业论文</span></div>
+        <h3>低等水生动物线粒体序列特征分析</h3>
+        <p class="desc">水产养殖学本科阶段的分子生物学研究：基于线粒体基因序列分析低等水生动物的遗传特征，完成数据处理、序列比对与结果讨论，并顺利通过毕业答辩。</p>
+        <div class="tags"><span class="chip">分子生物学</span><span class="chip">序列分析</span><span class="chip">数据处理</span></div>
+      </article>
+
+      <article class="card reveal" data-cat="sci">
+        <div class="top"><span class="badge">科普讲解</span><span class="period">2023 — 至今</span></div>
+        <h3>海洋科普与讲解服务</h3>
+        <p class="desc">从自然科学馆讲解队到各类科普活动现场，累计为中小学生与公众做海洋生物讲解；获福建省科普讲解大赛优秀奖，参与厦门国际海洋周，并赴深圳坝光自然学校调研。</p>
+        <div class="tags"><span class="chip">科普讲解</span><span class="chip">研学课程</span><span class="chip">志愿服务</span></div>
+      </article>
+
+      <article class="card reveal" data-cat="data">
+        <div class="top"><span class="badge">课程研究</span><span class="period">商业数据分析</span></div>
+        <h3>A 股数据分析与建模</h3>
+        <p class="desc">基于约 3600 条 A 股数据，完成 OLS 回归、关联规则挖掘与聚类分析，输出完整实验报告与可复现代码，训练从数据到结论的完整链路。</p>
+        <div class="tags"><span class="chip">Python</span><span class="chip">OLS 回归</span><span class="chip">关联规则</span><span class="chip">聚类</span></div>
+      </article>
+
+      <article class="card reveal" data-cat="data">
+        <div class="top"><span class="badge">课程研究</span><span class="period">客户关系管理</span></div>
+        <h3>王者荣耀服务质量研究</h3>
+        <p class="desc">基于 SERVQUAL 五维度设计问卷并开展调查，量化玩家感知的服务质量差距，据此提出改进建议。</p>
+        <div class="tags"><span class="chip">SERVQUAL</span><span class="chip">问卷设计</span><span class="chip">服务评价</span></div>
+      </article>
+
+      <article class="card reveal" data-cat="biz">
+        <div class="top"><span class="badge">教学服务</span><span class="period">2022.06 — 至今</span></div>
+        <h3>飞盘教练 · 课后服务授课</h3>
+        <p class="desc">在厦门糙场体育公司担任飞盘教练，累计教学经验 4 年；作为翔安区"特色课后服务"教师，为中小学讲授飞盘与英语课程。</p>
+        <div class="tags"><span class="chip">飞盘教学</span><span class="chip">英语授课</span><span class="chip">青少年体育</span></div>
+      </article>
+
+      <article class="card muted reveal" data-cat="past">
+        <div class="top"><span class="badge">早期尝试 · 已停止</span><span class="period">2026 上半年</span></div>
+        <h3>心海项目</h3>
+        <p class="desc">2026 年上半年参与的一段校园创业尝试：与退役军人唐嘉骏合作，在中山路做水母、小丑鱼快闪，并获"青春思明"公众号报道。项目最终未能落地——店铺资源给到我手上，我没有去开，这段经历到此为止。</p>
+        <div class="tags"><span class="chip">快闪零售</span><span class="chip">未落地</span><span class="chip">经验教训</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 经历 -->
+<section id="journey">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Journey</span>
+      <h2>经历时间线</h2>
+      <p>从社团干部到企业经营，每一段都留下真实交付。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="date">2022.06 起</div>
+        <h4>厦门糙场体育公司 · 飞盘教练</h4>
+        <p>开始从事飞盘教学，至今累计 4 年授课经验。</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="date">本科阶段</div>
+        <h4>海洋渔业协会 · 自然科学馆讲解队</h4>
+        <p>参与集美大学海洋渔业协会干部竞聘，并加入自然科学馆科普讲解队，把水产专业转成面向公众的讲解能力。</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="date">2025.04 起</div>
+        <h4>跟随陈楠老师开展海洋科普</h4>
+        <p>参与集美大学水产学院与观赏海洋生物科普教育基地的科普活动，逐步接手项目负责人角色。</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="date">2026.02 — 03</div>
+        <h4>中山路快闪（心海项目）</h4>
+        <p>在厦门中山路摆设水母、小丑鱼快闪摊位，场地与水电由思明团区委、中华街道提供；3 月 23 日"青春思明"公众号《新锋·成长｜这群人在中山路种下创业梦想》报道了这次摆摊。</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="date">2026.06</div>
+        <h4>闽宁携手护苗计划 · 点亮微心愿</h4>
+        <p>通过思明团区委认领闽宁镇困境儿童微心愿；7 月 18 日"青春思明"《闽宁携手护苗计划｜"微心愿"全数点亮》刊出我的感言。</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="date">2026.07.16 — 07.22</div>
+        <h4>闽宁兴农实践队 · 宁夏吴忠</h4>
+        <p>随集美大学水产学院实践队赴宁夏开展海洋科普公益：7 月 17 日梧桐树乡科普助教，7 月 22 日红色研学。</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="date">2026 — 至今</div>
+        <h4>企业化经营</h4>
+        <p>常州龙成润龙蔬菜有限公司总裁、厦门棘星海洋科技有限公司董事长、集梦追光摄影工作室创始人兼行政主管、启尚诚贸顾问，四条业务线并行推进。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 照片墙 -->
+<section id="gallery">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Gallery</span>
+      <h2>现场照片</h2>
+      <p>科普现场、实践队、竞赛与实验室——点击任意照片可放大查看。</p>
+    </div>
+    <div class="gallery" id="galleryGrid">
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g9.jpg" alt="集美大学观赏海洋生物科普教育基地合影"><span class="zoom">⤢</span><figcaption>集美大学观赏海洋生物科普教育基地 · 水产试验场合影</figcaption></figure>
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g3.jpg" alt="海胆科普讲解现场"><span class="zoom">⤢</span><figcaption>海胆科普讲解现场</figcaption></figure>
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g8.jpg" alt="教孩子们喂食水母"><span class="zoom">⤢</span><figcaption>科普基地：带孩子们喂食水母</figcaption></figure>
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g10.jpg" alt="水母生活史讲解装置"><span class="zoom">⤢</span><figcaption>水母生活史讲解装置</figcaption></figure>
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g5.jpg" alt="宁夏灵武海洋科普活动合影"><span class="zoom">⤢</span><figcaption>宁夏灵武海洋科普活动合影（"闽宁兴农"实践队）</figcaption></figure>
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g7.jpg" alt="校长慰问实践队师生合影"><span class="zoom">⤢</span><figcaption>校长一行与实践队师生合影</figcaption></figure>
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g4.jpg" alt="育苗指导"><span class="zoom">⤢</span><figcaption>育苗指导 · 养殖车间</figcaption></figure>
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g1.jpg" alt="2025 福建省大学生创新大赛现场"><span class="zoom">⤢</span><figcaption>2025 福建省大学生创新大赛现场</figcaption></figure>
+      <figure class="shot reveal"><img loading="lazy" src="assets/gallery/g2.jpg" alt="院士面对面交流活动"><span class="zoom">⤢</span><figcaption>"院士面对面"交流活动</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 技能 -->
+<section id="skills">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Skills</span>
+      <h2>能力与工具</h2>
+      <p>水产专业底子 + 商业运营 + 数据能力。</p>
+    </div>
+    <div class="skills">
+      <div class="skill-box reveal">
+        <h4><span class="ico">水</span>水产与海洋</h4>
+        <div class="bar"><div class="lbl"><span>观赏生物繁育与养护</span><span>熟练</span></div><div class="track"><div class="fill" style="width:86%"></div></div></div>
+        <div class="bar"><div class="lbl"><span>水族造景与病害防治</span><span>熟练</span></div><div class="track"><div class="fill" style="width:78%"></div></div></div>
+        <div class="bar"><div class="lbl"><span>科普讲解与课程开发</span><span>熟练</span></div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+      </div>
+      <div class="skill-box reveal">
+        <h4><span class="ico">数</span>数据与商业</h4>
+        <div class="bar"><div class="lbl"><span>Python / pandas 数据分析</span><span>熟练</span></div><div class="track"><div class="fill" style="width:82%"></div></div></div>
+        <div class="bar"><div class="lbl"><span>统计建模（OLS / 聚类）</span><span>熟练</span></div><div class="track"><div class="fill" style="width:76%"></div></div></div>
+        <div class="bar"><div class="lbl"><span>商业策划与项目申报</span><span>熟练</span></div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+      </div>
+      <div class="skill-box reveal">
+        <h4><span class="ico">工</span>工具与运营</h4>
+        <div class="pill-list">
+          <span class="pill">Excel / 透视与可视化</span>
+          <span class="pill">HTML / CSS / JS</span>
+          <span class="pill">Python 自动化</span>
+          <span class="pill">python-pptx</span>
+          <span class="pill">python-docx</span>
+          <span class="pill">Photoshop</span>
+          <span class="pill">短视频剪辑</span>
+          <span class="pill">新媒体运营</span>
+          <span class="pill">供应链与渠道</span>
+          <span class="pill">团队与排期管理</span>
+          <span class="pill">Linux / Shell</span>
+          <span class="pill">Git</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 证书与荣誉 -->
+<section id="certs">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Credentials</span>
+      <h2>证书与荣誉</h2>
+      <p>资格类证书、专业技能证书与竞赛奖项。</p>
+    </div>
+    <div class="filters reveal" id="certFilters">
+      <button class="filter on" data-f="all">全部</button>
+      <button class="filter" data-f="qual">执业与资格</button>
+      <button class="filter" data-f="skill">专业技能</button>
+      <button class="filter" data-f="award">竞赛与荣誉</button>
+    </div>
+    <div class="certs">
+      <div class="cert reveal" data-cat="qual"><div class="kind">执业资格</div><div class="name">执业兽医（水生）</div><div class="note">水生动物诊疗与防疫</div></div>
+      <div class="cert reveal" data-cat="skill"><div class="kind">职业技能</div><div class="name">营养师（高级）</div><div class="note">与蔬菜供应链业务相关</div></div>
+      <div class="cert reveal" data-cat="skill"><div class="kind">职业技能</div><div class="name">健康管理师（高级）</div><div class="note">健康管理与服务</div></div>
+      <div class="cert reveal" data-cat="skill"><div class="kind">职业技能</div><div class="name">研学旅行导师</div><div class="note">研学课程设计与带团</div></div>
+      <div class="cert reveal" data-cat="skill"><div class="kind">职业技能</div><div class="name">数字营销师（初级）</div><div class="note">数字化营销能力认证</div></div>
+      <div class="cert reveal" data-cat="skill"><div class="kind">职业技能</div><div class="name">用户增长运营师（三级）</div><div class="note">用户运营与增长</div></div>
+      <div class="cert reveal" data-cat="skill"><div class="kind">专业技能</div><div class="name">品牌策划师（初级 / 专业能力）</div><div class="note">品牌策略与策划</div></div>
+      <div class="cert reveal" data-cat="qual"><div class="kind">航空资质</div><div class="name">轻型民用无人驾驶航空器操控培训合格</div><div class="note">AOPA 会员，持有无人机执照</div></div>
+      <div class="cert reveal" data-cat="qual"><div class="kind">语言与驾驶</div><div class="name">普通话二级乙等 · C1D 驾驶证</div><div class="note">讲解与外勤出行</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">竞赛奖项</div><div class="name">中国国际大学生创新大赛 · 福建省金奖</div><div class="note">教育部 A 类赛事</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">竞赛奖项</div><div class="name">全国大学生电子商务三创赛 · 省级一等奖</div><div class="note">创新、创意及创业挑战赛</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">竞赛奖项</div><div class="name">福建省科普讲解大赛 · 优秀奖</div><div class="note">科普讲解能力</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">竞赛奖项</div><div class="name">品牌策划赛 · 国家级二等奖</div><div class="note">品牌策划方向</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">竞赛奖项</div><div class="name">挑战杯创业计划竞赛 · 校级三等奖</div><div class="note">集美大学选拔赛</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">竞赛奖项</div><div class="name">大学生创新创业训练计划 · 校级金奖</div><div class="note">国创项目</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">体育奖项</div><div class="name">沙茶面飞盘赛最佳精神奖 · 学村杯优秀奖</div><div class="note">飞盘赛事</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">志愿服务</div><div class="name">累计志愿服务数百小时</div><div class="note">海洋科普、赛事与社区服务</div></div>
+      <div class="cert reveal" data-cat="award"><div class="kind">社会实践</div><div class="name">2026 年暑期"三下乡"社会实践活动证明</div><div class="note">校级实践团队成员</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GitHub -->
+<section id="github">
+  <div class="container">
+    <div class="sec-head gh-head reveal">
+      <div>
+        <span class="eyebrow">GitHub</span>
+        <h2>代码与开源</h2>
+        <p>以下内容实时读取自 GitHub 公开接口，仓库、语言与贡献一目了然。</p>
+      </div>
+      <a class="btn btn-ghost" id="ghOpen" href="https://github.com" target="_blank" rel="noopener">在 GitHub 打开 ↗</a>
+    </div>
+    <div id="ghRoot">
+      <div class="gh-loading">正在读取 GitHub 数据…</div>
+    </div>
+  </div>
+</section>
+
+<!-- 联系 -->
+<section id="contact">
+  <div class="container">
+    <div class="contact reveal">
+      <h2>一起做点事</h2>
+      <p>无论是海洋科技、农业供应链、影像服务，还是商业策划与数据分析，都欢迎找我聊聊。我常驻江苏常州，在厦门有公司和项目，跨省协作是常态。</p>
+      <div class="links">
+        <a class="link" id="contactGh" href="https://github.com" target="_blank" rel="noopener">⌥ GitHub</a>
+        <a class="link" href="tel:18150886939">📞 18150886939</a>
+        <button class="link copy" data-copy="18150886939" type="button">📋 复制手机号<span class="tip">已复制</span></button>
+        <button class="link copy" data-copy="83423037453" type="button">♪ 复制抖音号<span class="tip">已复制</span></button>
+        <a class="link" href="#top">📍 福建厦门 · 江苏常州</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container inner">
+    <span>© 2026 刘威 · Liu Wei</span>
+    <span>海洋科技 × 现代农业 × 影像服务 × 数据分析</span>
+  </div>
+</footer>
+
+<!-- 灯箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="关闭">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="下一张">›</button>
+  <figure>
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+    <div class="counter" id="lbCount"></div>
+  </figure>
+</div>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="glow" id="glow"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =====================================================================
+   配置区：填好 GitHub 用户名即可让整站联动（见下方 GITHUB_USERNAME）
+   ===================================================================== */
+const CONFIG = {
+  GITHUB_USERNAME: "sixShark",   // ← 已接入；换成别的用户名只需改这里
+  AVATAR_URL: "assets/avatar-cut.png",   // 抠图后的透明底证件照（已美颜）
+  EMAIL: "1159185498@qq.com",      // ← 邮箱，填了会自动出现在联系区
+  MAX_REPOS: 9,
+  CACHE_MINUTES: 30
+};
+
+/* ---------- 导航 ---------- */
+const nav = document.getElementById('nav');
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 20);
+  const ids = ['about','business','education','projects','gallery','journey','skills','certs','github','contact'];
+  let cur = '';
+  ids.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && el.getBoundingClientRect().top <= 140) cur = id;
+  });
+  navLinks.querySelectorAll('a:not(.nav-cta)').forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+  });
+});
+
+/* ---------- 滚动显现 ---------- */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ---------- 数字滚动 ---------- */
+(function () {
+  const nums = document.querySelectorAll('.stat .num[data-count]');
+  const co = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target, target = +el.dataset.count, suffix = el.dataset.suffix || '';
+      const start = performance.now(), dur = 1100;
+      (function step(now) {
+        const t = Math.min(1, (now - start) / dur);
+        const eased = 1 - Math.pow(1 - t, 3);
+        el.textContent = Math.round(target * eased) + suffix;
+        if (t < 1) requestAnimationFrame(step);
+      })(start);
+      co.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  nums.forEach(n => co.observe(n));
+})();
+
+/* ---------- 分类筛选 ---------- */
+function bindFilter(boxId, itemSel) {
+  const box = document.getElementById(boxId);
+  if (!box) return;
+  box.addEventListener('click', e => {
+    const btn = e.target.closest('.filter');
+    if (!btn) return;
+    box.querySelectorAll('.filter').forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+    const f = btn.dataset.f;
+    document.querySelectorAll(itemSel).forEach(card => {
+      const show = f === 'all' || card.dataset.cat === f;
+      card.classList.toggle('hide', !show);
+    });
+  });
+}
+bindFilter('projFilters', '#projects .card');
+bindFilter('certFilters', '#certs .cert');
+
+/* ---------- 照片灯箱 ---------- */
+(function () {
+  const shots = [...document.querySelectorAll('#galleryGrid .shot')];
+  const lb = document.getElementById('lightbox');
+  const img = document.getElementById('lbImg');
+  const cap = document.getElementById('lbCap');
+  const cnt = document.getElementById('lbCount');
+  let i = 0;
+  function show(n) {
+    i = (n + shots.length) % shots.length;
+    const s = shots[i];
+    img.src = s.querySelector('img').src;
+    img.alt = s.querySelector('img').alt;
+    cap.textContent = s.querySelector('figcaption').textContent;
+    cnt.textContent = `${i + 1} / ${shots.length}`;
+  }
+  function open(n) { show(n); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function close() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+  shots.forEach((s, idx) => s.addEventListener('click', () => open(idx)));
+  document.getElementById('lbClose').addEventListener('click', close);
+  document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); show(i - 1); });
+  document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); show(i + 1); });
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
+  });
+})();
+
+/* ---------- 一键复制 ---------- */
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+}
+document.querySelectorAll('.copy').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const text = btn.dataset.copy;
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (err) {
+      const ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+    }
+    btn.classList.add('copied');
+    showToast('已复制：' + text);
+    setTimeout(() => btn.classList.remove('copied'), 1400);
+  });
+});
+
+/* ---------- 回到顶部 / 光标光晕 ---------- */
+(function () {
+  const top = document.getElementById('topBtn');
+  const glow = document.getElementById('glow');
+  window.addEventListener('scroll', () => top.classList.toggle('show', window.scrollY > 500));
+  top.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  window.addEventListener('mousemove', e => {
+    glow.classList.add('on');
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+  });
+})();
+
+/* ---------- 头像 ---------- */
+(function () {
+  const img = document.getElementById('avatarImg');
+  if (!CONFIG.AVATAR_URL) return;
+  img.onload = () => { img.style.display = 'block'; };
+  img.onerror = () => { img.style.display = 'none'; };
+  img.src = CONFIG.AVATAR_URL;
+})();
+
+/* ---------- 邮箱 ---------- */
+if (CONFIG.EMAIL) {
+  const box = document.querySelector('#contact .links');
+  const a = document.createElement('a');
+  a.className = 'link';
+  a.href = 'mailto:' + CONFIG.EMAIL;
+  a.textContent = '✉ ' + CONFIG.EMAIL;
+  box.insertBefore(a, box.children[1]);
+}
+
+/* ---------- 背景气泡 ---------- */
+(function () {
+  const c = document.getElementById('bubbles'), ctx = c.getContext('2d');
+  let w, h, parts = [];
+  function resize() {
+    w = c.width = innerWidth; h = c.height = innerHeight;
+    const n = Math.min(46, Math.floor(w / 34));
+    parts = Array.from({ length: n }, () => ({
+      x: Math.random() * w, y: Math.random() * h,
+      r: Math.random() * 2.4 + 0.6, v: Math.random() * 0.35 + 0.1,
+      a: Math.random() * 0.45 + 0.12, d: Math.random() * Math.PI * 2
+    }));
+  }
+  function tick() {
+    ctx.clearRect(0, 0, w, h);
+    parts.forEach(p => {
+      p.y -= p.v; p.d += 0.01; p.x += Math.sin(p.d) * 0.28;
+      if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(140,205,225,${p.a})`; ctx.fill();
+    });
+    requestAnimationFrame(tick);
+  }
+  resize(); tick();
+  addEventListener('resize', resize);
+})();
+
+/* ---------- GitHub ---------- */
+const LANG_COLORS = {
+  JavaScript:'#f1e05a', TypeScript:'#3178c6', Python:'#3572A5', HTML:'#e34c26', CSS:'#563d7c',
+  Java:'#b07219', 'C++':'#f34b7d', C:'#555555', Go:'#00ADD8', Rust:'#dea584', PHP:'#4F5D95',
+  Shell:'#89e051', Vue:'#41b883', 'Jupyter Notebook':'#DA5B0B', Markdown:'#083fa1',
+  R:'#198CE7', SQL:'#e38c00', Swift:'#F05138', Kotlin:'#A97BFF', Dart:'#00B4AB'
+};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const fmtDate = iso => { const d = new Date(iso); return `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}`; };
+const root = document.getElementById('ghRoot');
+let repoData = [];
+
+function cacheGet(key) {
+  try {
+    const raw = localStorage.getItem(key);
+    if (!raw) return null;
+    const o = JSON.parse(raw);
+    if (Date.now() - o.t > CONFIG.CACHE_MINUTES * 60000) return null;
+    return o.d;
+  } catch (e) { return null; }
+}
+function cacheSet(key, data) {
+  try { localStorage.setItem(key, JSON.stringify({ t: Date.now(), d: data })); } catch (e) {}
+}
+
+function renderNotice(reason) {
+  root.innerHTML = `
+    <div class="gh-notice">
+      <p><b>GitHub 尚未配置。</b>${esc(reason || '')}</p>
+      <p style="margin-top:10px">打开 <code>index.html</code>，找到脚本顶部的 <code>CONFIG.GITHUB_USERNAME</code>，填入你的 GitHub 用户名
+      （即 <code>github.com/</code> 后面的那串），保存后刷新本页即可自动展示你的仓库与贡献图。</p>
+      <p style="margin-top:10px">接口来源：<code>api.github.com</code> 公开数据，无需登录，无需任何密钥。</p>
+    </div>`;
+}
+
+function renderRepos(list) {
+  const box = document.getElementById('repoBox');
+  if (!box) return;
+  if (!list.length) {
+    box.innerHTML = `<div class="gh-notice" style="grid-column:1/-1">
+      <p><b>账号已连接，但暂时没有公开仓库。</b></p>
+      <p style="margin-top:8px">这个区块会自动读取你的 GitHub 公开数据。新建或把仓库设为 Public 之后，这里会自动显示仓库卡片、语言统计与星标数。</p>
+      <p style="margin-top:8px">如果暂时不打算放代码，也可以把 GitHub 区块整段删掉——在 <code>index.html</code> 里搜索 <code>&lt;section id="github"&gt;</code> 即可。</p>
+    </div>`;
+    return;
+  }
+  box.innerHTML = list.map(r => `
+    <a class="repo" href="${esc(r.html_url)}" target="_blank" rel="noopener">
+      <div class="name">${esc(r.name)}</div>
+      <div class="desc">${esc(r.description || '暂无描述')}</div>
+      <div class="foot">
+        ${r.language ? `<span class="lang"><i style="background:${LANG_COLORS[r.language] || '#8b949e'}"></i>${esc(r.language)}</span>` : ''}
+        <span>★ ${r.stargazers_count}</span>
+        <span>⑂ ${r.forks_count}</span>
+        <span>更新于 ${fmtDate(r.pushed_at || r.updated_at)}</span>
+      </div>
+    </a>`).join('');
+}
+
+async function loadGitHub() {
+  const user = (CONFIG.GITHUB_USERNAME || '').trim();
+  if (!user) { renderNotice(''); return; }
+
+  const profileUrl = `https://api.github.com/users/${encodeURIComponent(user)}`;
+  const reposUrl = `https://api.github.com/users/${encodeURIComponent(user)}/repos?per_page=100&sort=updated`;
+  const link = `https://github.com/${encodeURIComponent(user)}`;
+  document.getElementById('ghOpen').href = link;
+  document.getElementById('contactGh').href = link;
+  document.getElementById('heroGh').href = link;
+
+  let profile = cacheGet('gh_profile_' + user);
+  let repos = cacheGet('gh_repos_' + user);
+  try {
+    if (!profile || !repos) {
+      const [pr, rr] = await Promise.all([fetch(profileUrl), fetch(reposUrl)]);
+      if (!pr.ok) throw new Error('用户不存在或接口受限（HTTP ' + pr.status + '）');
+      profile = await pr.json();
+      repos = await rr.json();
+      cacheSet('gh_profile_' + user, profile);
+      cacheSet('gh_repos_' + user, repos);
+    }
+  } catch (err) {
+    root.innerHTML = `<div class="gh-notice"><p><b>读取 GitHub 失败。</b>${esc(err.message)}</p>
+      <p style="margin-top:8px">请检查用户名是否正确，或稍后刷新重试（未登录状态接口限速 60 次/小时）。</p></div>`;
+    return;
+  }
+
+  repoData = repos.filter(r => !r.fork);
+  const langCount = {};
+  repoData.forEach(r => { if (r.language) langCount[r.language] = (langCount[r.language] || 0) + 1; });
+  const topLangs = Object.entries(langCount).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  const stars = repoData.reduce((s, r) => s + r.stargazers_count, 0);
+
+  root.innerHTML = `
+    <div class="gh-profile">
+      <img src="${esc(profile.avatar_url)}" alt="${esc(profile.login)}">
+      <div class="info">
+        <div class="name">${esc(profile.name || profile.login)}</div>
+        <div class="login">@${esc(profile.login)} · 加入于 ${fmtDate(profile.created_at)}</div>
+        <div class="bio">${esc(profile.bio || '这位用户还没有写简介。')}</div>
+      </div>
+      <div class="gh-stats">
+        <div class="s"><b>${profile.public_repos}</b><span>仓库</span></div>
+        <div class="s"><b>${stars}</b><span>星标</span></div>
+        <div class="s"><b>${profile.followers}</b><span>关注者</span></div>
+        <div class="s"><b>${profile.following}</b><span>关注中</span></div>
+      </div>
+    </div>
+    <div class="gh-controls">
+      <button class="gh-btn on" data-sort="updated">最近更新</button>
+      <button class="gh-btn" data-sort="stars">星标最多</button>
+      <button class="gh-btn" data-sort="name">名称排序</button>
+      ${topLangs.length ? `<span style="margin-left:auto;font-size:13.5px;color:var(--text-mute);align-self:center">主要语言：${topLangs.map(([l, n]) => `${esc(l)} (${n})`).join(' · ')}</span>` : ''}
+    </div>
+    <div class="repos" id="repoBox"></div>
+    <div class="gh-graph">
+      <h4>贡献热力图</h4>
+      <img alt="GitHub 贡献图" src="https://ghchart.rshah.org/0b2545/${encodeURIComponent(user)}"
+           onerror="this.parentElement.style.display='none'">
+    </div>`;
+
+  const sorters = {
+    updated: (a, b) => new Date(b.pushed_at || b.updated_at) - new Date(a.pushed_at || a.updated_at),
+    stars: (a, b) => b.stargazers_count - a.stargazers_count,
+    name: (a, b) => a.name.localeCompare(b.name)
+  };
+  const draw = mode => renderRepos([...repoData].sort(sorters[mode]).slice(0, CONFIG.MAX_REPOS));
+  draw('updated');
+  root.querySelectorAll('.gh-btn').forEach(btn => btn.addEventListener('click', () => {
+    root.querySelectorAll('.gh-btn').forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+    draw(btn.dataset.sort);
+  }));
+}
+loadGitHub();
+</script>
+</body>
+</html>
