@@ -7,6 +7,7 @@
 <meta name="description" content="刘威 — 2001 年生，江苏常州。常州龙成润龙蔬菜有限公司总裁、厦门棘星海洋科技有限公司董事长、集梦追光摄影工作室创始人。集美大学水产养殖学学士，工商管理学院商务2571班在读。">
 <meta name="theme-color" content="#07172e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -286,6 +287,15 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
   transition:opacity .4s;opacity:0}
 .glow.on{opacity:1}
 
+/* 点击显示联系方式 */
+.mask{background:transparent;border:1px dashed var(--line-strong);color:var(--text-dim);
+  padding:3px 12px;border-radius:8px;cursor:pointer;font-size:13.5px;font-family:inherit;transition:.2s}
+.mask:hover{border-color:var(--gold);color:var(--gold-soft)}
+.mask.on{border-color:transparent;padding:3px 0;color:var(--text)}
+.mask.on::after{content:"  ⧉";opacity:.45;font-size:12px}
+.link.mask{padding:12px 20px;border-radius:12px;border-style:dashed}
+.link.mask.on{border-style:solid;border-color:var(--line-strong);padding:12px 20px}
+
 /* 数字滚动 */
 .stat .num[data-count]{font-variant-numeric:tabular-nums}
 
@@ -410,10 +420,10 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
           <div class="row"><span class="k">在读</span><span class="v">集美大学工商管理学院 · 商务 2571 班</span></div>
           <div class="row"><span class="k">第二学位</span><span class="v">电子商务</span></div>
           <div class="row"><span class="k">执业资格</span><span class="v">执业兽医（水生）等</span></div>
-          <div class="row"><span class="k">电话</span><span class="v">18150886939</span></div>
-          <div class="row"><span class="k">邮箱</span><span class="v">1159185498@qq.com</span></div>
+          <div class="row"><span class="k">电话</span><span class="v"><button class="mask" type="button" data-secret="18150886939">点击显示</button></span></div>
+          <div class="row"><span class="k">邮箱</span><span class="v"><button class="mask" type="button" data-secret="1159185498@qq.com">点击显示</button></span></div>
           <div class="row"><span class="k">GitHub</span><span class="v">github.com/sixShark</span></div>
-          <div class="row"><span class="k">抖音</span><span class="v">83423037453</span></div>
+          <div class="row"><span class="k">抖音</span><span class="v"><button class="mask" type="button" data-secret="83423037453">点击显示</button></span></div>
         </div>
       </div>
     </div>
@@ -473,14 +483,14 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
         <p>高中阶段就读于常州北郊高级中学。</p>
       </div>
       <div class="tl-item edu reveal">
-        <div class="date">高考</div>
+        <div class="date">2020 年高考</div>
         <h4>江苏大学 · 车辆工程（中外合作办学）录取</h4>
-        <p>参加江苏高考，被江苏大学车辆工程中外合作办学专业录取；但因疫情无法出国就读，最终放弃该录取资格。</p>
+        <p>2020 年参加江苏高考，被江苏大学车辆工程中外合作办学专业录取；但因疫情无法出国就读，最终放弃该录取资格。</p>
       </div>
       <div class="tl-item edu reveal">
-        <div class="date">复读</div>
-        <h4>常州前黄国际</h4>
-        <p>因疫情无法出国，选择复读一年，在常州前黄国际学校完成备考，次年考入集美大学水产养殖学。</p>
+        <div class="date">2020.09 — 2021.06</div>
+        <h4>常州前黄国际（复读）</h4>
+        <p>因疫情无法出国，选择复读一年，在常州前黄国际学校完成备考。</p>
       </div>
       <div class="tl-item edu reveal">
         <div class="date">2021.09 — 2025.07</div>
@@ -745,11 +755,12 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
       <p>无论是海洋科技、农业供应链、影像服务，还是商业策划与数据分析，都欢迎找我聊聊。我常驻江苏常州，在厦门有公司和项目，跨省协作是常态。</p>
       <div class="links">
         <a class="link" id="contactGh" href="https://github.com" target="_blank" rel="noopener">⌥ GitHub</a>
-        <a class="link" href="tel:18150886939">📞 18150886939</a>
-        <button class="link copy" data-copy="18150886939" type="button">📋 复制手机号<span class="tip">已复制</span></button>
-        <button class="link copy" data-copy="83423037453" type="button">♪ 复制抖音号<span class="tip">已复制</span></button>
+        <button class="link mask" type="button" data-prefix="📞 " data-secret="18150886939">📞 点击显示手机号</button>
+        <button class="link mask" type="button" data-prefix="✉ " data-secret="1159185498@qq.com">✉ 点击显示邮箱</button>
+        <button class="link mask" type="button" data-prefix="♪ " data-secret="83423037453">♪ 点击显示抖音号</button>
         <a class="link" href="#top">📍 福建厦门 · 江苏常州</a>
       </div>
+      <p style="margin-top:18px;font-size:13px;color:var(--text-mute)">联系方式默认隐藏，点击后显示；再点一次即可复制。</p>
     </div>
   </div>
 </section>
@@ -932,14 +943,37 @@ document.querySelectorAll('.copy').forEach(btn => {
 })();
 
 /* ---------- 邮箱 ---------- */
-if (CONFIG.EMAIL) {
+if (CONFIG.EMAIL && !document.querySelector('.mask[data-secret="' + CONFIG.EMAIL + '"]')) {
   const box = document.querySelector('#contact .links');
-  const a = document.createElement('a');
-  a.className = 'link';
-  a.href = 'mailto:' + CONFIG.EMAIL;
-  a.textContent = '✉ ' + CONFIG.EMAIL;
+  const a = document.createElement('button');
+  a.type = 'button';
+  a.className = 'link mask';
+  a.dataset.secret = CONFIG.EMAIL;
+  a.dataset.prefix = '✉ ';
+  a.textContent = '✉ 点击显示邮箱';
   box.insertBefore(a, box.children[1]);
 }
+
+/* ---------- 点击显示 / 再点复制 ---------- */
+document.addEventListener('click', async e => {
+  const b = e.target.closest('.mask');
+  if (!b) return;
+  const secret = b.dataset.secret || '';
+  if (!b.classList.contains('on')) {
+    b.classList.add('on');
+    b.textContent = (b.dataset.prefix || '') + secret;
+    b.title = '点击复制';
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(secret);
+  } catch (err) {
+    const ta = document.createElement('textarea');
+    ta.value = secret; document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); ta.remove();
+  }
+  showToast('已复制：' + secret);
+});
 
 /* ---------- 背景气泡 ---------- */
 (function () {
